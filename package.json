@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "build": "bun build.js",
-    "dev": "bun dev-server.js"
+    "dev": "bun dev-server.js",
+    "test:social": "node scripts/verify-social-preview.js https://blog.brokolidev.com"
   },
   "keywords": [
     "blog",
@@ -17,6 +18,7 @@
   "author": "Ted Choi <bocalist@gmail.com>",
   "license": "MIT",
   "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
     "front-matter": "^4.0.2",
     "marked": "^15.0.7",
     "prismjs": "^1.30.0"

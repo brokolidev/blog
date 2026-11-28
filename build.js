@@ -1,4 +1,5 @@
 import fs from 'fs';
+import { createSocialCard, resolveContentImage } from './scripts/social-preview.js';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import frontMatter from 'front-matter';
@@ -320,18 +321,15 @@ async function build() {
   const sortedYears = Object.keys(yearGroups).sort((a, b) => Number(b) - Number(a));
 
   function resolvePostOgImage(post) {
-    const imgMatch = ((post.ko && post.ko.html) || (post.en && post.en.html) || '').match(/<img[^>]+src="([^"]+)"/i);
-    if (imgMatch && imgMatch[1]) {
-      const rawUrl = imgMatch[1].startsWith('http')
-        ? imgMatch[1]
-        : `https://blog.brokolidev.com${imgMatch[1].startsWith('/') ? '' : '/'}${imgMatch[1]}`;
-      const versionTag = `${(post.date || '20261019').replace(/-/g, '')}b`;
-      return rawUrl.includes('?') ? rawUrl : `${rawUrl}?v=${versionTag}`;
-    }
-    return 'https://brokolidev.com/img/profile.png';
+    return resolveContentImage({ root: __dirname, origin: 'https://blog.brokolidev.com',
+      html: post.ko.html || post.en.html, explicit: post.ko.og_image || post.ko.image || '' })
+      || createSocialCard({ root: __dirname, origin: 'https://blog.brokolidev.com',
+        title: post.ko.title, section: `Blog / ${post.ko.category}`, description: post.ko.excerpt, date: String(post.date) });
   }
 
-  const rootOgImage = 'https://blog.brokolidev.com/img/posts/black-deer-han-kang.png?v=20261019b';
+  const rootOgImage = createSocialCard({ root: __dirname, origin: 'https://blog.brokolidev.com',
+    title: 'Notes, stories & reflections', section: 'The blog',
+    description: 'Essays on books, films, music, and building things.', accent: '#c4b5fd' });
 
   // 1. Generate Individual Standalone Post Pages
   for (const post of pairedPosts) {
@@ -481,7 +479,7 @@ async function build() {
   <!-- Primary Meta Tags -->
   <title>Blog - brokolidev</title>
   <meta name="title" content="Blog - brokolidev">
-  <meta name="description" content="Engineering worklog, architecture retrospectives, and development notes by Ted Choi.">
+  <meta name="description" content="Essays on books, films, music, and software development by Ted Choi.">
   <meta name="keywords" content="Ted Choi, Software Engineer, Full Stack, Laravel, TypeScript, Docker, Cloud, AI Developer, brokolidev, Engineering Blog, Worklog">
   <meta name="author" content="Ted Choi">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -491,7 +489,7 @@ async function build() {
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="brokolidev">
   <meta property="og:title" content="Blog - brokolidev">
-  <meta property="og:description" content="Engineering worklog, architecture retrospectives, and development notes by Ted Choi.">
+  <meta property="og:description" content="Essays on books, films, music, and software development by Ted Choi.">
   <meta property="og:url" content="https://blog.brokolidev.com/">
   <meta property="og:image" content="${rootOgImage}">
   <meta property="og:image:secure_url" content="${rootOgImage}">
@@ -500,7 +498,7 @@ async function build() {
   <!-- Twitter Cards -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Blog - brokolidev">
-  <meta name="twitter:description" content="Engineering worklog, architecture retrospectives, and development notes by Ted Choi.">
+  <meta name="twitter:description" content="Essays on books, films, music, and software development by Ted Choi.">
   <meta name="twitter:image" content="${rootOgImage}">
   <meta name="twitter:creator" content="@brokolidev">
 
@@ -524,7 +522,7 @@ async function build() {
     "@type": "Blog",
     "name": "Blog - brokolidev",
     "url": "https://blog.brokolidev.com/",
-    "description": "Engineering worklog, architecture retrospectives, and development notes by Ted Choi.",
+    "description": "Essays on books, films, music, and software development by Ted Choi.",
     "author": {
       "@type": "Person",
       "name": "Ted Choi",
