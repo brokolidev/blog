@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full antialiased dark" data-lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090b">
+
+  <!-- Primary Meta Tags -->
+  <title class="lang-ko">푸른길 (2026) - 한준희 - Blog - brokolidev</title>
+  <meta name="title" content="푸른길 (2026) - 한준희 - Blog - brokolidev">
+  <meta name="description" content="흔한 미제 살인사건 플롯이지만, 한국과 일본 형사의 공조와 한국어·일본어·영어가 뒤섞인 낯선 배경 덕분에 새롭게 다가온 넷플릭스 시리즈 《푸른길》 감상.">
+  <meta name="keywords" content="Review, Series, Crime, Netflix, Review, brokolidev, Engineering Worklog, Ted Choi">
+  <meta name="author" content="Ted Choi">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://blog.brokolidev.com/posts/blue-road-han-jun-hee.html">
+
+  <!-- Open Graph / Facebook / Threads / LinkedIn -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="brokolidev">
+  <meta property="og:title" content="푸른길 (2026) - 한준희 - Blog - brokolidev">
+  <meta property="og:description" content="흔한 미제 살인사건 플롯이지만, 한국과 일본 형사의 공조와 한국어·일본어·영어가 뒤섞인 낯선 배경 덕분에 새롭게 다가온 넷플릭스 시리즈 《푸른길》 감상.">
+  <meta property="og:url" content="https://blog.brokolidev.com/posts/blue-road-han-jun-hee.html">
+  <meta property="og:image" content="https://blog.brokolidev.com/img/posts/blue-road-han-jun-hee.jpg">
+  <meta property="og:image:secure_url" content="https://blog.brokolidev.com/img/posts/blue-road-han-jun-hee.jpg">
+  <meta property="og:image:alt" content="푸른길 (2026) - 한준희">
+  <meta property="article:published_time" content="2026-12-02">
+  <meta property="article:author" content="Ted Choi">
+  <meta property="og:locale" content="ko_KR">
+
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="푸른길 (2026) - 한준희 - Blog - brokolidev">
+  <meta name="twitter:description" content="흔한 미제 살인사건 플롯이지만, 한국과 일본 형사의 공조와 한국어·일본어·영어가 뒤섞인 낯선 배경 덕분에 새롭게 다가온 넷플릭스 시리즈 《푸른길》 감상.">
+  <meta name="twitter:image" content="https://blog.brokolidev.com/img/posts/blue-road-han-jun-hee.jpg">
+  <meta name="twitter:creator" content="@brokolidev">
+
+  
+  <!-- Favicons & Manifest -->
+  <link rel="icon" type="image/x-icon" href="../favicon.ico">
+  <link rel="shortcut icon" href="../img/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="../img/favicon_io/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../img/favicon_io/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../img/favicon_io/apple-touch-icon.png">
+  <link rel="manifest" href="../img/favicon_io/site.webmanifest">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://rsms.me/">
+  <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=20261013b">
+  
+  <style id="bilingual-guard-style">
+    /* Show ONLY active language, never both */
+    html[data-lang="ko"] .lang-en,
+    html:not([data-lang="en"]) .lang-en {
+      display: none !important;
+    }
+    html[data-lang="en"] .lang-ko {
+      display: none !important;
+    }
+  </style>
+  
+  <script>
+    if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      document.documentElement.classList.add('dark');
+    } else {
+      document.documentElement.classList.remove('dark');
+    }
+
+    var urlParams = new URLSearchParams(window.location.search);
+    var queryLang = (urlParams.get('lang') || '').toLowerCase();
+    var savedLang = localStorage.getItem('lang');
+    var activeLang = 'ko';
+    if (queryLang === 'ko' || queryLang === 'en') {
+      activeLang = queryLang;
+    } else if (savedLang === 'ko' || savedLang === 'en') {
+      activeLang = savedLang;
+    } else {
+      var navLang = (navigator.language || navigator.userLanguage || '').toLowerCase();
+      if (navLang && !navLang.startsWith('ko') && navLang.startsWith('en')) {
+        activeLang = 'en';
+      }
+    }
+    document.documentElement.setAttribute('data-lang', activeLang);
+
+    // Global fail-safe language toggle (instant execution, zero cache-lag, no double toggle)
+    window.toggleAppLanguage = function (e) {
+      if (e) {
+        if (typeof e.preventDefault === 'function') e.preventDefault();
+        if (typeof e.stopPropagation === 'function') e.stopPropagation();
+      }
+      var html = document.documentElement;
+      var cur = html.getAttribute('data-lang') === 'en' ? 'en' : 'ko';
+      var next = cur === 'ko' ? 'en' : 'ko';
+      html.setAttribute('data-lang', next);
+      try {
+        localStorage.setItem('lang', next);
+      } catch (err) {}
+    };
+  </script>
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "푸른길 (2026) - 한준희",
+    "datePublished": "2026-12-02",
+    "description": "흔한 미제 살인사건 플롯이지만, 한국과 일본 형사의 공조와 한국어·일본어·영어가 뒤섞인 낯선 배경 덕분에 새롭게 다가온 넷플릭스 시리즈 《푸른길》 감상.",
+    "image": "https://blog.brokolidev.com/img/posts/blue-road-han-jun-hee.jpg",
+    "url": "https://blog.brokolidev.com/posts/blue-road-han-jun-hee.html",
+    "author": {
+      "@type": "Person",
+      "name": "Ted Choi",
+      "url": "https://brokolidev.com"
+    }
+  }
+  </script>
+
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0KR5V5X1NT"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-0KR5V5X1NT');
+  </script>
+</head>
+<body>
+  
+  <!-- Ambient Background Light Effects (Identical to brokolidev.com) -->
+  <div class="ambient-glow" aria-hidden="true">
+    <div class="ambient-blob-1"></div>
+    <div class="ambient-blob-2"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="header-outer">
+      <div class="header-inner">
+        <!-- Brand / Logo -->
+        <a href="https://brokolidev.com" class="header-brand">
+          <span>brokoli<span class="text-accent">.dev</span></span>
+        </a>
+
+        <!-- Navigation Links & Theme Toggle -->
+        <nav class="header-nav">
+          <a href="https://brokolidev.com/utils" class="nav-tab-inactive">
+            <span class="nav-tab-with-icon"><span>Utils</span><span class="nav-icon-bolt">⚡</span></span>
+          </a>
+          <a href="../index.html" class="nav-tab-active">
+            <span>Blog</span>
+          </a>
+          <a href="https://history.brokolidev.com" class="nav-tab-inactive">
+            <span>History</span>
+          </a>
+
+          <!-- Theme Toggle -->
+          <button type="button" id="theme-toggle" aria-label="Toggle theme" class="theme-btn">
+            <i class="fas fa-sun theme-icon-sun"></i>
+            <i class="fas fa-moon theme-icon-moon"></i>
+          </button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-wrapper">
+    <div class="main-outer">
+      <div class="main-inner">
+        <div class="post-top-nav" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+          <a href="../index.html" class="nav-tab-active" style="display: inline-flex; gap: 0.4rem;">
+            <i class="fas fa-arrow-left" style="font-size: 0.75rem;"></i>
+            <span>Timeline</span>
+          </a>
+          <button type="button" class="lang-toggle-btn" id="lang-toggle-btn" onclick="toggleAppLanguage(event)" aria-label="Toggle language">
+            <span class="lang-toggle-opt lang-opt-ko">KR</span>
+            <span class="lang-toggle-sep">/</span>
+            <span class="lang-toggle-opt lang-opt-en">EN</span>
+          </button>
+        </div>
+
+        <article class="log-item is-open" style="border: none; background: transparent; box-shadow: none;">
+          <div class="log-meta-strip" style="border-top: 1px solid var(--border-subtle); padding-top: 1rem;">
+            <div>
+              <span class="log-date" style="font-size: 0.9rem;">2026-12-02</span>
+              <span style="margin: 0 0.5rem; color: var(--text-faint);">•</span>
+              <span class="log-tag lang-ko">Review</span>
+              <span class="log-tag lang-en">Review</span>
+              <span style="margin: 0 0.5rem; color: var(--text-faint);">•</span>
+              <span class="lang-ko">2 min</span>
+              <span class="lang-en">2 min</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 0.5rem;">
+              <button type="button" class="log-permalink-btn" data-slug="blue-road-han-jun-hee" title="Copy direct link to this post">
+                <i class="fas fa-link"></i> Copy Link
+              </button>
+            </div>
+          </div>
+
+          <h1 class="lang-ko" style="font-size: 1.85rem; font-weight: 800; letter-spacing: -0.03em; margin-bottom: 1.5rem; color: var(--text-main);">
+            푸른길 (2026) - 한준희
+          </h1>
+          <h1 class="lang-en" style="font-size: 1.85rem; font-weight: 800; letter-spacing: -0.03em; margin-bottom: 1.5rem; color: var(--text-main);">
+            The Blue Road (2026) - Han Jun-hee
+          </h1>
+
+          <div class="prose-content lang-ko">
+            <p><img src="/img/posts/blue-road-han-jun-hee.jpg" alt="푸른길 (2026) 포스터"></p>
+<p>살인자의 이야기가 판치는 넷플릭스에 또 하나의 살인자 시리즈가 올라왔다.</p>
+<p>전체적인 플롯은 사실 너무나 흔해빠진 이야기이다. 아주 오래전에 미제로 남은 살인사건이 다시 발생하고 그 과정을 추적해가는 형사들의 스토리. 그래서 스토리 자체에는 사실 큰 매력이 없다.</p>
+<p>그래서 그런지 여러가지 장치를 덧붙여놓은게 보인다. 이런 장치와 설정들이 뭐 스토리에 엄청나게 긴장감을 심어주는 요소처럼 구성을 해놨지만 실질적으로 생각해보면 꼭 그렇지도 않은 것들이다. 그래도 스토리 진행하는데 방해요소까지는 아니어서 나름 괜찮게 봤다.</p>
+<p>이 드라마에서 가장 흥미로운 부분은 한국과 일본의 형사가 서로 공조해서 사건을 풀어간다는 것인데, 이것도 마찬가지로 설정 자체는 뭐 크게 특별할 것이 없지만 한국인의 입장에서 보다보니 여러가지 좀 재미있는 요소들이 많이 있었다.</p>
+<p>그리고 한국이 아닌 다른 나라에서 진행되는 장면들과 한국어와 일본어, 영어가 중간중간 섞여서 나오는 장면들이 이상하게도 신선하고 재미있었다. 똑같은 그림을 한국어와 한국을 배경으로 했다면 너무나 진부했을 그런 장면들인데도 배경과 언어가 달라지니 또 이렇게 새롭게 다가오는게 좀 신기했달까.</p>
+<p>좀 아쉬웠던것은 후반부에 등장하는 정재영의 포스가 미쳤는데 서사가 너무 빈약했던게 흠이었던 것 같다.</p>
+<p>전체적으로는 꽤 잘 만든 작품이라고 생각한다.</p>
+
+          </div>
+          <div class="prose-content lang-en">
+            
+<div class="ai-disclaimer" role="note">
+  <span class="ai-disclaimer-badge"><i class="fas fa-robot"></i> AI Translated</span>
+  <span class="ai-disclaimer-text">Please note that this post was translated by AI and may feel slightly awkward or unnatural. If you wish to experience the raw, genuine sentiment of my writing, you should probably learn Korean! 😉</span>
+</div>
+<p><img src="/img/posts/blue-road-han-jun-hee.jpg" alt="The Blue Road (2026) - Han Jun-hee"></p>
+<p>Netflix, already overflowing with stories about killers, has added yet another murder series to its lineup.</p>
+<p>The overall plot is, frankly, an all-too-familiar one: a murder case that went unsolved long ago resurfaces, and detectives follow the trail. So the story itself doesn&#39;t hold much appeal.</p>
+<p>Perhaps that&#39;s why you can see various devices layered on top of it. These devices and settings are built as if they inject tremendous tension into the story, but when you actually think about it, they don&#39;t really. Still, they never got in the way of the story&#39;s progress, so I enjoyed it well enough.</p>
+<p>The most interesting part of this drama is that Korean and Japanese detectives cooperate to crack the case. Again, the premise itself isn&#39;t particularly special, but watching it as a Korean, I found plenty of fun little details.</p>
+<p>The scenes set outside Korea, and the moments where Korean, Japanese, and English mix together, felt oddly fresh and entertaining. The very same shots would have felt utterly clichéd in Korean with a Korean backdrop, yet changing the setting and language made them feel new. That was a curious thing.</p>
+<p>One letdown was Jung Jae-young, who appears in the latter half: his presence is absolutely commanding, but his character&#39;s backstory was far too thin.</p>
+<p>Overall, I think it&#39;s a pretty well-made series.</p>
+
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© 2026 <strong>brokolidev.com</strong> · Ted Choi</p>
+    </div>
+  </footer>
+  <script src="../js/main.js?v=20261013b"></script>
+</body>
+</html>
