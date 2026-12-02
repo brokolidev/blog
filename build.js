@@ -181,6 +181,9 @@ function getHeaderHtml(rootPrefix = '') {
 
         <!-- Navigation Links & Theme Toggle -->
         <nav class="header-nav">
+          <a href="https://brokolidev.com/soccer" class="nav-tab-inactive">
+            <span>Soccer</span>
+          </a>
           <a href="https://brokolidev.com/utils" class="nav-tab-inactive">
             <span class="nav-tab-with-icon"><span>Utils</span><span class="nav-icon-bolt">⚡</span></span>
           </a>
@@ -381,7 +384,7 @@ async function build() {
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css?v=20261013b">
+  <link rel="stylesheet" href="../css/style.css?v=20261202">
   ${CRITICAL_LANG_CSS}
   ${getHeadInitScript()}
 
@@ -511,7 +514,7 @@ async function build() {
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=20261019">
+  <link rel="stylesheet" href="/css/style.css?v=20261202">
   ${CRITICAL_LANG_CSS}
   ${getHeadInitScript()}
 
