@@ -179,26 +179,50 @@ function getHeaderHtml(rootPrefix = '') {
           <span>brokoli<span class="text-accent">.dev</span></span>
         </a>
 
-        <!-- Navigation Links & Theme Toggle -->
-        <nav class="header-nav">
-          <a href="https://brokolidev.com/soccer" class="nav-tab-inactive">
-            <span>Soccer</span>
-          </a>
-          <a href="https://brokolidev.com/utils" class="nav-tab-inactive">
-            <span class="nav-tab-with-icon"><span>Utils</span><span class="nav-icon-bolt">⚡</span></span>
-          </a>
-          <a href="${rootPrefix ? rootPrefix + 'index.html' : '/'}" class="nav-tab-active">
-            <span>Blog</span>
-          </a>
-          <a href="https://history.brokolidev.com" class="nav-tab-inactive">
-            <span>History</span>
-          </a>
+        <div class="header-actions">
+          <!-- Desktop Navigation -->
+          <nav class="header-nav" aria-label="Main navigation">
+            <a href="https://brokolidev.com/soccer" class="nav-tab-inactive">
+              <span>Soccer</span>
+            </a>
+            <a href="https://brokolidev.com/utils" class="nav-tab-inactive">
+              <span class="nav-tab-with-icon"><span>Utils</span><span class="nav-icon-bolt">⚡</span></span>
+            </a>
+            <a href="${rootPrefix ? rootPrefix + 'index.html' : '/'}" class="nav-tab-active" aria-current="page">
+              <span>Blog</span>
+            </a>
+            <a href="https://history.brokolidev.com" class="nav-tab-inactive">
+              <span>History</span>
+            </a>
+          </nav>
 
           <!-- Theme Toggle -->
           <button type="button" id="theme-toggle" aria-label="Toggle theme" class="theme-btn">
             <i class="fas fa-sun theme-icon-sun"></i>
             <i class="fas fa-moon theme-icon-moon"></i>
           </button>
+
+          <!-- Mobile Menu Button -->
+          <button type="button" id="mobile-menu-toggle" class="theme-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+            <i class="fas fa-bars menu-icon-open"></i>
+            <i class="fas fa-times menu-icon-close"></i>
+          </button>
+        </div>
+
+        <!-- Mobile Navigation Panel -->
+        <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation" hidden>
+          <a href="https://brokolidev.com/soccer" class="nav-tab-inactive mobile-menu-link">
+            <span>Soccer</span>
+          </a>
+          <a href="https://brokolidev.com/utils" class="nav-tab-inactive mobile-menu-link">
+            <span class="nav-tab-with-icon"><span>Utils</span><span class="nav-icon-bolt">⚡</span></span>
+          </a>
+          <a href="${rootPrefix ? rootPrefix + 'index.html' : '/'}" class="nav-tab-active mobile-menu-link" aria-current="page">
+            <span>Blog</span>
+          </a>
+          <a href="https://history.brokolidev.com" class="nav-tab-inactive mobile-menu-link">
+            <span>History</span>
+          </a>
         </nav>
       </div>
     </div>
@@ -384,7 +408,7 @@ async function build() {
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css?v=20261202">
+  <link rel="stylesheet" href="../css/style.css?v=20261202b">
   ${CRITICAL_LANG_CSS}
   ${getHeadInitScript()}
 
@@ -463,7 +487,7 @@ async function build() {
   </main>
 
   ${getFooterHtml()}
-  <script src="../js/main.js?v=20261013b"></script>
+  <script src="../js/main.js?v=20261202"></script>
 </body>
 </html>`;
 
@@ -514,7 +538,7 @@ async function build() {
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=20261202">
+  <link rel="stylesheet" href="/css/style.css?v=20261202b">
   ${CRITICAL_LANG_CSS}
   ${getHeadInitScript()}
 
@@ -631,7 +655,7 @@ async function build() {
   </main>
 
   ${getFooterHtml()}
-  <script src="/js/main.js?v=20261019"></script>
+  <script src="/js/main.js?v=20261202"></script>
 </body>
 </html>`;
 
